@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alegriacontreras03-rgb.github.io/laparrilla/sitemap.xml
